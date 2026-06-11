@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Mahasiswa Baru</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f7f6; margin: 35px; color: #333; line-height: 1.6;">
+
+    <div style="text-align: center; margin-bottom: 20px;">
+        <img src="stitek logo.png" alt="Logo Kampus STITEK" title="Logo Kampus" style="width: 120px; height: auto;">
+        
+        <h1 style="color: #2c3e50; margin-top: 10px;">Formulir Pendaftaran Mahasiswa Baru</h1>
+    </div>
+
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; padding: 25px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        
+        <form action="/submit" method="post">
+            
+            <fieldset style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 20px; margin-bottom: 20px;">
+                <legend style="font-weight: bold; padding: 0 10px; color: #1d4ed8;">Data Pribadi</legend>
+                
+                <p style="margin-bottom: 15px;">
+                    <label for="nama_lengkap" style="font-weight: bold;">Nama Lengkap:</label><br>
+                    <input type="text" id="nama_lengkap" name="nama_lengkap" placeholder="Masukkan nama lengkap sesuai ijazah" required style="width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+                </p>
+                
+                <p style="margin-bottom: 15px;">
+                    <label for="email_pendaftar" style="font-weight: bold;">Alamat Email:</label><br>
+                    <input type="email" id="email_pendaftar" name="email" placeholder="contoh@domain.com" required style="width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;">
+                </p>
+                
+                <p style="margin-bottom: 15px;">
+                    <span style="font-weight: bold;">Jenis Kelamin:</span><br style="margin-bottom: 5px;">
+                    
+                    <input type="radio" id="pria" name="jenis_kelamin" value="Pria" required>
+                    <label for="pria" style="margin-right: 20px;">Pria</label>
+                    
+                    <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita" required>
+                    <label for="wanita">Wanita</label>
+                </p>
+
+                <p style="margin-bottom: 5px;">
+                    <label for="alamat_lengkap" style="font-weight: bold;">Alamat Lengkap (Opsional):</label><br>
+                    <textarea id="alamat_lengkap" name="alamat" rows="4" placeholder="Tuliskan alamat rumah atau domisili saat ini..." style="width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-family: Arial, sans-serif;"></textarea>
+                </p>
+            </fieldset>
+
+
+            <fieldset style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 20px; margin-bottom: 25px;">
+                <legend style="font-weight: bold; padding: 0 10px; color: #1d4ed8;">Pilihan Jurusan & Hobi</legend>
+                
+                <p style="margin-bottom: 20px;">
+                    <label for="pilihan_jurusan" style="font-weight: bold;">Pilihan Jurusan:</label><br>
+                    <select id="pilihan_jurusan" name="jurusan" required style="width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px;">
+                        <option value="">-- Pilih Salah Satu Jurusan --</option>
+                        <option value="Teknik Informatika">Teknik Informatika</option>
+                        <option value="Manajemen">Manajemen</option>
+                        <option value="Akuntansi">Akuntansi</option>
+                    </select>
+                </p>
+
+                <p style="margin-bottom: 5px;">
+                    <span style="font-weight: bold;">Pilihan Hobi (Bisa pilih lebih dari satu):</span><br style="margin-bottom: 5px;">
+                    
+                    <input type="checkbox" id="hobi_membaca" name="hobi[]" value="Membaca">
+                    <label for="hobi_membaca" style="margin-right: 15px;">Membaca</label>
+                    
+                    <input type="checkbox" id="hobi_olahraga" name="hobi[]" value="Olahraga">
+                    <label for="hobi_olahraga" style="margin-right: 15px;">Olahraga</label>
+                    
+                    <input type="checkbox" id="hobi_musik" name="hobi[]" value="Musik">
+                    <label for="hobi_musik">Musik</label>
+                </p>
+            </fieldset>
+
+            <div style="text-align: center;">
+                <button type="submit" style="background-color: #1d4ed8; color: white; border: none; padding: 12px 24px; font-size: 16px; font-weight: bold; border-radius: 4px; cursor: pointer; width: 100%;">
+                    Kirim Data Pendaftaran
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <div style="text-align: center; margin-top: 25px;">
+        <p>Belum yakin dengan pilihan Anda? Silakan pelajari detail kurikulum di <a href="https://www.stitek.ac.id" target="_blank" style="color: #1d4ed8; text-decoration: none; font-weight: bold;">Halaman Informasi Kampus STITEK</a></p>
+    </div>
+
+</body>
+</html>
